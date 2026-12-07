@@ -16,7 +16,7 @@ data suite and its checks for a pairs venue unchanged against its own conversion
 the SDK's (`meridian.roles.data.pairs`, open-meridian 0.36.0), never copied
 between them.
 
-**Status.** 0.12.0, built on open-meridian 0.36.0 (contract 30: each dataset describes Kraken's terms in words and how a gap in it is recovered, no licence declared; contract v29: from 0.11.0 its work is one class for its role, `Lake` -- the SDK's pairs feed -- registered with `meridian.run`, its stream kept open by the SDK's supervisor; contract v28: its feed delay reported, a crossed quote recorded invalid at the edge; contract v27: the stream's liveness recorded; the data suite's v27 cases; the book's depth kept raw, open question 232; its work the SDK's role helpers), holding the
+**Status.** 0.13.0, built on open-meridian 0.38.0, contract 31 (from contract 30, each dataset describes Kraken's terms in words and how a gap in it is recovered, no licence declared; contract v29: from 0.11.0 its work is one class for its role, `Lake` -- the SDK's pairs feed -- registered with `meridian.run`, its stream kept open by the SDK's supervisor; contract v28: its feed delay reported, a crossed quote recorded invalid at the edge; contract v27: the stream's liveness recorded; the data suite's v27 cases; the book's depth kept raw, open question 232; its work the SDK's role helpers), holding the
 role `data`.
 
 ## What it does
