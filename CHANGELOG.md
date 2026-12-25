@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+SDK 0.40.1, from 0.38.0; its own code is unchanged.
+
 ## 0.13.0
 
 SDK 0.38.0, contract 31: runs on a core of contract 31, which refuses older plugins.
