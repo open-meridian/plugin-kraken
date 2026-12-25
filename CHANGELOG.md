@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-SDK 0.40.1; nothing changes on its pages or in the data it records.
+SDK 0.40.1, from 0.38.0; its own code is unchanged.
 
 ## 0.13.0
 
